@@ -10,7 +10,7 @@ def main():
 
     print("Harga Kopi:", p1._harga)
     print("Stok Susu:", p2._stok)
-    
+
       
 
     print("Harga Kopi setelah update:", p1._harga)
